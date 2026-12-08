@@ -1,0 +1,822 @@
+{
+ "by_date": {
+  "2026-12-01": {
+   "ankara": {
+    "breakfast": {
+     "calories": 960,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {
+      "Beyaz Peynir": 124,
+      "Dere Otlu Poğaça": 292,
+      "Kaşarlı Omlet": 224,
+      "Siyah/Yeşil Zeytin": 40,
+      "Sosis Kızartması": 280
+     },
+     "items": [
+      "Kaşarlı Omlet",
+      "Sosis Kızartması",
+      "Dere Otlu Poğaça",
+      "Beyaz Peynir",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-01"
+   }
+  },
+  "2026-12-02": {
+   "ankara": {
+    "breakfast": {
+     "calories": 675,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {
+      "Haşlanmış Yumurta": 90,
+      "Patates Kavurması": 150,
+      "Simit": 275,
+      "Siyah/Yeşil Zeytin": 40,
+      "Yöresel Peynir": 120
+     },
+     "items": [
+      "Haşlanmış Yumurta",
+      "Patates Kavurması",
+      "Simit",
+      "Yöresel Peynir",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-02"
+   }
+  },
+  "2026-12-03": {
+   "ankara": {
+    "breakfast": {
+     "calories": null,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {},
+     "items": [
+      "Sucuklu Omlet",
+      "Mevsim Sebzeleri Söğüş",
+      "Çikolatalı Milföy Börek",
+      "Kaşar Peyniri",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-03"
+   }
+  },
+  "2026-12-04": {
+   "ankara": {
+    "breakfast": {
+     "calories": 864,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {
+      "Beyaz Peynir": 124,
+      "Haşlanmış Yumurta": 90,
+      "Karışık Pizza": 280,
+      "Patates Kızartması": 330,
+      "Siyah/Yeşil Zeytin": 40
+     },
+     "items": [
+      "Haşlanmış Yumurta",
+      "Patates Kızartması",
+      "Karışık Pizza",
+      "Beyaz Peynir",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-04"
+   }
+  },
+  "2026-12-05": {
+   "ankara": {
+    "breakfast": {
+     "calories": null,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {},
+     "items": [
+      "Peynirli Omlet",
+      "Karışık Kızartma",
+      "Peynirli/Ispanaklı Börek",
+      "Labne Peynir",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-05"
+   }
+  },
+  "2026-12-06": {
+   "ankara": {
+    "breakfast": {
+     "calories": null,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {},
+     "items": [
+      "Haşlanmış Yumurta",
+      "Domatesli Biberli Sucuk Sote",
+      "Pişi+Domates Salatalık",
+      "Kaşar Peyniri",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-06"
+   }
+  },
+  "2026-12-07": {
+   "ankara": {
+    "breakfast": {
+     "calories": 931,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {
+      "Beyaz Peynir": 124,
+      "Patates Salatası": 271,
+      "Sade Omlet": 115,
+      "Siyah/Yeşil Zeytin": 40,
+      "Zeytinli/Peynirli Açma": 381
+     },
+     "items": [
+      "Sade Omlet",
+      "Patates Salatası",
+      "Zeytinli/Peynirli Açma",
+      "Beyaz Peynir",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-07"
+   }
+  },
+  "2026-12-08": {
+   "ankara": {
+    "breakfast": {
+     "calories": null,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {},
+     "items": [
+      "Haşlanmış Yumurta",
+      "Mevsim Sebzeleri Söğüş",
+      "Pankek+Bal+Tereyağ",
+      "Yöresel Peynir",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-08"
+   }
+  },
+  "2026-12-09": {
+   "ankara": {
+    "breakfast": {
+     "calories": 840,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {
+      "Beyaz Peynir": 124,
+      "Menemen": 106,
+      "Patates Kızartması": 330,
+      "Siyah/Yeşil Zeytin": 40,
+      "Çikolatalı Milföy Börek": 240
+     },
+     "items": [
+      "Menemen",
+      "Patates Kızartması",
+      "Çikolatalı Milföy Börek",
+      "Beyaz Peynir",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-09"
+   }
+  },
+  "2026-12-10": {
+   "ankara": {
+    "breakfast": {
+     "calories": null,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {},
+     "items": [
+      "Haşlanmış Yumurta",
+      "Salçalı Sosis",
+      "Sade Poğaça",
+      "Kaşar Peyniri",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-10"
+   }
+  },
+  "2026-12-11": {
+   "ankara": {
+    "breakfast": {
+     "calories": null,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {},
+     "items": [
+      "Kaşarlı Omlet",
+      "Haşlanmış Patates+Domates-Salatalık",
+      "Simit",
+      "Beyaz Peynir",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-11"
+   }
+  },
+  "2026-12-12": {
+   "ankara": {
+    "breakfast": {
+     "calories": null,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {},
+     "items": [
+      "Haşlanmış Yumurta",
+      "Domates Soslu Biber Kızartması",
+      "Peynirli/Ispanaklı Börek",
+      "Krem Peynir",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-12"
+   }
+  },
+  "2026-12-13": {
+   "ankara": {
+    "breakfast": {
+     "calories": 629,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {
+      "Beyaz Peynir": 124,
+      "Mozaik Kek": 170,
+      "Patates Kroket": 120,
+      "Siyah/Yeşil Zeytin": 40,
+      "Sucuklu Omlet": 175
+     },
+     "items": [
+      "Sucuklu Omlet",
+      "Patates Kroket",
+      "Mozaik Kek",
+      "Beyaz Peynir",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-13"
+   }
+  },
+  "2026-12-14": {
+   "ankara": {
+    "breakfast": {
+     "calories": null,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {},
+     "items": [
+      "Haşlanmış Yumurta",
+      "Mevsim Sebzeleri Söğüş",
+      "Sade Poğaça+Reçel",
+      "Kaşar Peyniri",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-14"
+   }
+  },
+  "2026-12-15": {
+   "ankara": {
+    "breakfast": {
+     "calories": null,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {},
+     "items": [
+      "Sade Omlet",
+      "Patates Kızartması",
+      "Kaşarlı Milföy Börek",
+      "Beyaz Peynir",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-15"
+   }
+  },
+  "2026-12-16": {
+   "ankara": {
+    "breakfast": {
+     "calories": 805,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {
+      "Haşlanmış Yumurta": 90,
+      "Simit": 275,
+      "Siyah/Yeşil Zeytin": 40,
+      "Sosis Kızartması": 280,
+      "Yöresel Peynir": 120
+     },
+     "items": [
+      "Haşlanmış Yumurta",
+      "Sosis Kızartması",
+      "Simit",
+      "Yöresel Peynir",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-16"
+   }
+  },
+  "2026-12-17": {
+   "ankara": {
+    "breakfast": {
+     "calories": 857,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {
+      "Karışık Pizza": 280,
+      "Labne Peynir": 42,
+      "Patates Salatası": 271,
+      "Peynirli Omlet": 224,
+      "Siyah/Yeşil Zeytin": 40
+     },
+     "items": [
+      "Peynirli Omlet",
+      "Patates Salatası",
+      "Karışık Pizza",
+      "Labne Peynir",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-17"
+   }
+  },
+  "2026-12-18": {
+   "ankara": {
+    "breakfast": {
+     "calories": null,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {},
+     "items": [
+      "Haşlanmış Yumurta",
+      "Karışık Kızartma",
+      "Dere Otlu Poğaça",
+      "Beyaz Peynir",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-18"
+   }
+  },
+  "2026-12-19": {
+   "ankara": {
+    "breakfast": {
+     "calories": null,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {},
+     "items": [
+      "Sucuklu Omlet",
+      "Muz",
+      "Peynirli/Ispanaklı Börek",
+      "Kaşar Peyniri",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-19"
+   }
+  },
+  "2026-12-20": {
+   "ankara": {
+    "breakfast": {
+     "calories": null,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {},
+     "items": [
+      "Haşlanmış Yumurta",
+      "Patates Kavurması",
+      "Pişi+Domates-Salatalık",
+      "Beyaz Peynir",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-20"
+   }
+  },
+  "2026-12-21": {
+   "ankara": {
+    "breakfast": {
+     "calories": 1015,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {
+      "Kaşar Peyniri": 120,
+      "Kaşarlı Omlet": 224,
+      "Salçalı Sosis": 250,
+      "Siyah/Yeşil Zeytin": 40,
+      "Zeytinli/Peynirli Açma": 381
+     },
+     "items": [
+      "Kaşarlı Omlet",
+      "Salçalı Sosis",
+      "Zeytinli/Peynirli Açma",
+      "Kaşar Peyniri",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-21"
+   }
+  },
+  "2026-12-22": {
+   "ankara": {
+    "breakfast": {
+     "calories": null,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {},
+     "items": [
+      "Haşlanmış Yumurta",
+      "Domates Soslu Biber Kızartması",
+      "Sade Kek",
+      "Beyaz Peynir",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-22"
+   }
+  },
+  "2026-12-23": {
+   "ankara": {
+    "breakfast": {
+     "calories": null,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {},
+     "items": [
+      "Menemen",
+      "Elmalı Kurabiye/Tart",
+      "Simit",
+      "Krem Peynir",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-23"
+   }
+  },
+  "2026-12-24": {
+   "ankara": {
+    "breakfast": {
+     "calories": null,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {},
+     "items": [
+      "Haşlanmış Yumurta+Domates-Salatalık",
+      "Patates Kroket",
+      "Peynirli/Ispanaklı Börek",
+      "Kaşar Peyniri",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-24"
+   }
+  },
+  "2026-12-25": {
+   "ankara": {
+    "breakfast": {
+     "calories": null,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {},
+     "items": [
+      "Sade Omlet",
+      "Tepsi Kumpir",
+      "Pişi+Sürülebilir Çikolata",
+      "Yöresel Peynir",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-25"
+   }
+  },
+  "2026-12-26": {
+   "ankara": {
+    "breakfast": {
+     "calories": null,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {},
+     "items": [
+      "Haşlanmış Yumurta",
+      "Mevsim Sebzeleri Söğüş",
+      "Sade Poğaça+Bal+Tereyağ",
+      "Beyaz Peynir",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-26"
+   }
+  },
+  "2026-12-27": {
+   "ankara": {
+    "breakfast": {
+     "calories": 895,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {
+      "Kaşar Peyniri": 120,
+      "Patates Salatası": 271,
+      "Peynirli Omlet": 224,
+      "Siyah/Yeşil Zeytin": 40,
+      "Çikolatalı Milföy Börek": 240
+     },
+     "items": [
+      "Peynirli Omlet",
+      "Patates Salatası",
+      "Çikolatalı Milföy Börek",
+      "Kaşar Peyniri",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-27"
+   }
+  },
+  "2026-12-28": {
+   "ankara": {
+    "breakfast": {
+     "calories": null,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {},
+     "items": [
+      "Haşlanmış Yumurta",
+      "Sosis Kızartması",
+      "Pankek+Reçel",
+      "Yöresel Peynir",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-28"
+   }
+  },
+  "2026-12-29": {
+   "ankara": {
+    "breakfast": {
+     "calories": 781,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {
+      "Beyaz Peynir": 124,
+      "Dere Otlu Poğaça": 292,
+      "Patates Kavurması": 150,
+      "Siyah/Yeşil Zeytin": 40,
+      "Sucuklu Omlet": 175
+     },
+     "items": [
+      "Sucuklu Omlet",
+      "Patates Kavurması",
+      "Dere Otlu Poğaça",
+      "Beyaz Peynir",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-29"
+   }
+  },
+  "2026-12-30": {
+   "ankara": {
+    "breakfast": {
+     "calories": null,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {},
+     "items": [
+      "Haşlanmış Yumurta",
+      "Portakal",
+      "Karışık Pizza",
+      "Labne Peynir",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-30"
+   }
+  },
+  "2026-12-31": {
+   "ankara": {
+    "breakfast": {
+     "calories": 1068,
+     "details": [
+      "500 ml Su",
+      "Çeyrek Ekmek"
+     ],
+     "item_calories": {
+      "Beyaz Peynir": 124,
+      "Kaşarlı Omlet": 224,
+      "Patates Kızartması": 330,
+      "Peynirli/Ispanaklı Börek": 350,
+      "Siyah/Yeşil Zeytin": 40
+     },
+     "items": [
+      "Kaşarlı Omlet",
+      "Patates Kızartması",
+      "Peynirli/Ispanaklı Börek",
+      "Beyaz Peynir",
+      "Siyah/Yeşil Zeytin"
+     ],
+     "source": "kykyemek",
+     "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+    },
+    "city": "Ankara",
+    "city_slug": "ankara",
+    "date": "2026-12-31"
+   }
+  }
+ },
+ "generated_at": "2026-12-08T19:30:00+00:00",
+ "source": "https://kykyemek.com"
+}

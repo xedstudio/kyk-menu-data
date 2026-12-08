@@ -1,0 +1,60 @@
+name: scrape
+
+on:
+  schedule:
+    # Her gun 03:17 UTC — bugunun menusunu taze tut (aylik arsiv de birikir)
+    - cron: "17 3 * * *"
+    # Her ayin 1'i 04:23 UTC — yeni ayin tamamini al
+    - cron: "23 4 1 * *"
+  workflow_dispatch:
+    inputs:
+      delay:
+        description: "Istekler arasi bekleme (sn)"
+        required: false
+        default: "4"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scrape
+  cancel-in-progress: false
+
+jobs:
+  scrape:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Scrape kykyemek.com
+        run: python scraper.py --out data --delay "${{ github.event.inputs.delay || 4 }}"
+
+      - name: Commit data
+        run: |
+          git config user.name  "kyk-menu-bot"
+          git config user.email "kyk-menu-bot@users.noreply.github.com"
+          git add data
+          if git diff --staged --quiet; then
+            echo "degisiklik yok"
+          else
+            git commit -m "data: $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
+
+      - name: Ozet
+        if: always()
+        run: |
+          python - <<'PY'
+          import json, os
+          p = "data/kyk_menus.json"
+          if not os.path.exists(p):
+              print("arsiv yok"); raise SystemExit
+          d = json.load(open(p, encoding="utf-8"))["by_date"]
+          t = json.load(open("data/kyk_today.json", encoding="utf-8"))
+          print(f"gun: {len(d)} | bugun menulu il: {t['total_cities_with_menu']}")
+          PY
