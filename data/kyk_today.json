@@ -1,6 +1,29 @@
 {
  "date": "2026-12-08",
- "last_updated": "2026-12-08T19:30:00+00:00",
- "menus": {},
- "total_cities_with_menu": 0
+ "last_updated": "2026-12-08T19:49:16+00:00",
+ "menus": {
+  "ankara": {
+   "breakfast": {
+    "calories": null,
+    "details": [
+     "500 ml Su",
+     "Çeyrek Ekmek"
+    ],
+    "item_calories": {},
+    "items": [
+     "Haşlanmış Yumurta",
+     "Mevsim Sebzeleri Söğüş",
+     "Pankek+Bal+Tereyağ",
+     "Yöresel Peynir",
+     "Siyah/Yeşil Zeytin"
+    ],
+    "source": "kykyemek",
+    "source_url": "https://kykyemek.com/Menu/GetDailyMenu/Ankara"
+   },
+   "city": "Ankara",
+   "city_slug": "ankara",
+   "date": "2026-12-08"
+  }
+ },
+ "total_cities_with_menu": 1
 }

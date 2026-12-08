@@ -27,7 +27,7 @@
  {
   "name": "Ankara",
   "slug": "ankara",
-  "has_today_menu": false
+  "has_today_menu": true
  },
  {
   "name": "Antalya",
