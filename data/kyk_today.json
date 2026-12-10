@@ -1,26 +1,20 @@
 {
- "date": "2026-12-09",
- "last_updated": "2026-12-09T17:09:06+00:00",
+ "date": "2026-12-10",
+ "last_updated": "2026-12-10T18:40:01+00:00",
  "menus": {
   "ankara": {
    "breakfast": {
-    "calories": 840,
+    "calories": null,
     "details": [
      "500 ml Su",
      "Çeyrek Ekmek"
     ],
-    "item_calories": {
-     "Beyaz Peynir": 124,
-     "Menemen": 106,
-     "Patates Kızartması": 330,
-     "Siyah/Yeşil Zeytin": 40,
-     "Çikolatalı Milföy Börek": 240
-    },
+    "item_calories": {},
     "items": [
-     "Menemen",
-     "Patates Kızartması",
-     "Çikolatalı Milföy Börek",
-     "Beyaz Peynir",
+     "Haşlanmış Yumurta",
+     "Salçalı Sosis",
+     "Sade Poğaça",
+     "Kaşar Peyniri",
      "Siyah/Yeşil Zeytin"
     ],
     "source": "kykyemek",
@@ -28,7 +22,7 @@
    },
    "city": "Ankara",
    "city_slug": "ankara",
-   "date": "2026-12-09"
+   "date": "2026-12-10"
   }
  },
  "total_cities_with_menu": 1
