@@ -1,6 +1,6 @@
 {
- "date": "2026-12-11",
- "last_updated": "2026-12-11T19:57:51+00:00",
+ "date": "2026-12-12",
+ "last_updated": "2026-12-12T18:39:47+00:00",
  "menus": {
   "ankara": {
    "breakfast": {
@@ -11,10 +11,10 @@
     ],
     "item_calories": {},
     "items": [
-     "Kaşarlı Omlet",
-     "Haşlanmış Patates+Domates-Salatalık",
-     "Simit",
-     "Beyaz Peynir",
+     "Haşlanmış Yumurta",
+     "Domates Soslu Biber Kızartması",
+     "Peynirli/Ispanaklı Börek",
+     "Krem Peynir",
      "Siyah/Yeşil Zeytin"
     ],
     "source": "kykyemek",
@@ -22,7 +22,7 @@
    },
    "city": "Ankara",
    "city_slug": "ankara",
-   "date": "2026-12-11"
+   "date": "2026-12-12"
   }
  },
  "total_cities_with_menu": 1
